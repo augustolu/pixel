@@ -1,0 +1,175 @@
+
+> client@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.56.1:3000
+
+✓ Starting...
+✓ Ready in 1189ms
+⨯ ReferenceError: window is not defined
+    at GameCanvas (src\components\GameCanvas.tsx:132:24)
+  130 |             <canvas
+  131 |                 ref={canvasRef}
+> 132 |                 width={window.innerWidth}
+      |                        ^
+  133 |                 height={window.innerHeight}
+  134 |                 onMouseDown={handleMouseDown}
+  135 |                 onMouseMove={handleMouseMove} {
+  digest: '878652368'
+}
+ GET / 500 in 2.1s (compile: 1927ms, render: 215ms)
+⨯ ReferenceError: window is not defined
+    at GameCanvas (src\components\GameCanvas.tsx:132:24)
+  130 |             <canvas
+  131 |                 ref={canvasRef}
+> 132 |                 width={window.innerWidth}
+      |                        ^
+  133 |                 height={window.innerHeight}
+  134 |                 onMouseDown={handleMouseDown}
+  135 |                 onMouseMove={handleMouseMove} {
+  digest: '878652368'
+}
+ GET / 500 in 108ms (compile: 18ms, render: 90ms)
+⨯ ReferenceError: window is not defined
+    at GameCanvas (src\components\GameCanvas.tsx:132:24)
+  130 |             <canvas
+  131 |                 ref={canvasRef}
+> 132 |                 width={window.innerWidth}
+      |                        ^
+  133 |                 height={window.innerHeight}
+  134 |                 onMouseDown={handleMouseDown}
+  135 |                 onMouseMove={handleMouseMove} {
+  digest: '878652368'
+}
+ GET / 500 in 101ms (compile: 12ms, render: 89ms)
+⨯ ReferenceError: window is not defined
+    at GameCanvas (src\components\GameCanvas.tsx:132:24)
+  130 |             <canvas
+  131 |                 ref={canvasRef}
+> 132 |                 width={window.innerWidth}
+      |                        ^
+  133 |                 height={window.innerHeight}
+  134 |                 onMouseDown={handleMouseDown}
+  135 |                 onMouseMove={handleMouseMove} {
+  digest: '878652368'
+}
+ GET / 500 in 64ms (compile: 8ms, render: 56ms)
+⨯ ReferenceError: window is not defined
+    at GameCanvas (src\components\GameCanvas.tsx:132:24)
+  130 |             <canvas
+  131 |                 ref={canvasRef}
+> 132 |                 width={window.innerWidth}
+      |                        ^
+  133 |                 height={window.innerHeight}
+  134 |                 onMouseDown={handleMouseDown}
+  135 |                 onMouseMove={handleMouseMove} {
+  digest: '878652368'
+}
+ GET / 500 in 61ms (compile: 10ms, render: 52ms)
+✓ Compiled in 56ms
+✓ Compiled in 58ms
+⨯ ReferenceError: window is not defined
+    at GameCanvas (src\components\GameCanvas.tsx:170:24)
+  168 |             <canvas
+  169 |                 ref={canvasRef}
+> 170 |                 width={window.innerWidth}
+      |                        ^
+  171 |                 height={window.innerHeight}
+  172 |                 onMouseDown={handleMouseDown}
+  173 |                 onMouseMove={handleMouseMove} {
+  digest: '2804833115'
+}
+ GET / 500 in 337ms (compile: 140ms, render: 197ms)
+✓ Compiled in 34ms
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 36ms
+⨯ ReferenceError: window is not defined
+    at GameCanvas (src\components\GameCanvas.tsx:198:24)
+  196 |             <canvas
+  197 |                 ref={canvasRef}
+> 198 |                 width={window.innerWidth}
+      |                        ^
+  199 |                 height={window.innerHeight}
+  200 |                 onMouseDown={handleMouseDown}
+  201 |                 onMouseMove={handleMouseMove} {
+  digest: '2804833115'
+}
+⨯ ReferenceError: window is not defined
+    at GameCanvas (src\components\GameCanvas.tsx:198:24)
+  196 |             <canvas
+  197 |                 ref={canvasRef}
+> 198 |                 width={window.innerWidth}
+      |                        ^
+  199 |                 height={window.innerHeight}
+  200 |                 onMouseDown={handleMouseDown}
+  201 |                 onMouseMove={handleMouseMove} {
+  digest: '2804833115'
+}
+ GET / 500 in 450ms (compile: 135ms, render: 315ms)
+ GET / 500 in 122ms (compile: 16ms, render: 106ms)
+✓ Compiled in 52ms
+✓ Compiled in 36ms
+⨯ ReferenceError: window is not defined
+    at GameCanvas (src\components\GameCanvas.tsx:230:24)
+  228 |             <canvas
+  229 |                 ref={canvasRef}
+> 230 |                 width={window.innerWidth}
+      |                        ^
+  231 |                 height={window.innerHeight}
+  232 |                 onMouseDown={handleMouseDown}
+  233 |                 onMouseMove={handleMouseMove} {
+  digest: '2804833115'
+}
+ GET / 500 in 303ms (compile: 184ms, render: 118ms)
+⨯ ReferenceError: window is not defined
+    at GameCanvas (src\components\GameCanvas.tsx:230:24)
+  228 |             <canvas
+  229 |                 ref={canvasRef}
+> 230 |                 width={window.innerWidth}
+      |                        ^
+  231 |                 height={window.innerHeight}
+  232 |                 onMouseDown={handleMouseDown}
+  233 |                 onMouseMove={handleMouseMove} {
+  digest: '2804833115'
+}
+ GET / 500 in 63ms (compile: 8ms, render: 55ms)
+⨯ ReferenceError: window is not defined
+    at GameCanvas (src\components\GameCanvas.tsx:230:24)
+  228 |             <canvas
+  229 |                 ref={canvasRef}
+> 230 |                 width={window.innerWidth}
+      |                        ^
+  231 |                 height={window.innerHeight}
+  232 |                 onMouseDown={handleMouseDown}
+  233 |                 onMouseMove={handleMouseMove} {
+  digest: '2804833115'
+}
+ GET / 500 in 79ms (compile: 10ms, render: 69ms)
+⨯ ReferenceError: window is not defined
+    at GameCanvas (src\components\GameCanvas.tsx:230:24)
+  228 |             <canvas
+  229 |                 ref={canvasRef}
+> 230 |                 width={window.innerWidth}
+      |                        ^
+  231 |                 height={window.innerHeight}
+  232 |                 onMouseDown={handleMouseDown}
+  233 |                 onMouseMove={handleMouseMove} {
+  digest: '2804833115'
+}
+ GET / 500 in 52ms (compile: 6ms, render: 46ms)
+⨯ ReferenceError: window is not defined
+    at GameCanvas (src\components\GameCanvas.tsx:230:24)
+  228 |             <canvas
+  229 |                 ref={canvasRef}
+> 230 |                 width={window.innerWidth}
+      |                        ^
+  231 |                 height={window.innerHeight}
+  232 |                 onMouseDown={handleMouseDown}
+  233 |                 onMouseMove={handleMouseMove} {
+  digest: '2804833115'
+}
+ GET / 500 in 74ms (compile: 7ms, render: 66ms)
+✓ Compiled in 46ms

@@ -1,0 +1,199 @@
+
+> server@0.0.1 dev
+> ts-node src/index.ts
+
+[CronManager] Jobs initialized.
+Server running on port 3001
+Connected to Redis
+User connected: RmrXaPiGC2GZWWG8AAAB
+Socket RmrXaPiGC2GZWWG8AAAB joined world
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+User connected: JN-ON1NUUrD3r9oPAAAD
+Socket JN-ON1NUUrD3r9oPAAAD joined world
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+User connected: LquUEkiYeG0faN7tAAAF
+Socket LquUEkiYeG0faN7tAAAF joined world
+User connected: AQGfrZXAFRkVlixsAAAH
+Socket AQGfrZXAFRkVlixsAAAH joined world
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 4 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 4 pixels across 4 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+User connected: -mm5LoPTbheRKrtAAAAJ
+Socket -mm5LoPTbheRKrtAAAAJ joined world
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+User connected: kP7CDe2AufIs6O4kAAAL
+Socket kP7CDe2AufIs6O4kAAAL joined world
+User connected: lnF-G7aG00nMG0cEAAAN
+Socket lnF-G7aG00nMG0cEAAAN joined world
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 4 pixels across 4 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 4 pixels across 4 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 3 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+User connected: JQSNzIYZhUIc3r64AAAP
+Socket JQSNzIYZhUIc3r64AAAP joined world
+User connected: sBa81nkaus5NGXy4AAAR
+Socket sBa81nkaus5NGXy4AAAR joined world
+User connected: FijadC_emvwOBDdCAAAT
+Socket FijadC_emvwOBDdCAAAT joined world
+User connected: WzJnlvefx14RpXgeAAAV
+Socket WzJnlvefx14RpXgeAAAV joined world
+User connected: go8NAq4LpmC8LfBCAAAX
+Socket go8NAq4LpmC8LfBCAAAX joined world
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+User connected: 5ahSDevQCl93OZw0AAAZ
+Socket 5ahSDevQCl93OZw0AAAZ joined world
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 2 chunks to Redis.
+[PixelBatcher] Flushed 3 pixels across 2 chunks to Redis.
+User connected: pqZJMsV4nKJagKJ7AAAb
+Socket pqZJMsV4nKJagKJ7AAAb joined world
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+User connected: HwjUKZpVnQS8MqRqAAAd
+Socket HwjUKZpVnQS8MqRqAAAd joined world
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 2 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+User connected: fqiNT3__nHW0uHWfAAAf
+Socket fqiNT3__nHW0uHWfAAAf joined world
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+User connected: jpzFDEyaHmSGT-YGAAAh
+Socket jpzFDEyaHmSGT-YGAAAh joined world
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+[PixelBatcher] Flushed 1 pixels across 1 chunks to Redis.
+User connected: rIzg8r9AQiPl2ZN_AAAj
+Socket rIzg8r9AQiPl2ZN_AAAj joined world

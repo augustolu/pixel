@@ -1,0 +1,44 @@
+
+> server@0.0.1 dev
+> ts-node src/index.ts
+
+C:\Users\Administrator\Desktop\Pixel Legacy Frontier\node_modules\@prisma\client\src\runtime\getPrismaClient.ts:259
+        throw new PrismaClientInitializationError(
+              ^
+PrismaClientInitializationError: `PrismaClient` needs to be constructed with a non-empty, valid `PrismaClientOptions`:
+
+```
+new PrismaClient({
+  ...
+})
+```
+
+or
+
+```
+constructor() {
+  super({ ... });
+}
+```
+          
+    at new t (C:\Users\Administrator\Desktop\Pixel Legacy Frontier\node_modules\@prisma\client\src\runtime\getPrismaClient.ts:259:15)
+    at Object.<anonymous> (C:\Users\Administrator\Desktop\Pixel Legacy Frontier\apps\server\src\services\UpkeepService.ts:3:16)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Module.m._compile (C:\Users\Administrator\Desktop\Pixel Legacy Frontier\apps\server\node_modules\ts-node\src\index.ts:1618:23)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Administrator\Desktop\Pixel Legacy Frontier\apps\server\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24) {
+  clientVersion: '7.3.0',
+  errorCode: undefined,
+  retryable: undefined
+}
+npm error Lifecycle script `dev` failed with error:
+npm error code 1
+npm error path C:\Users\Administrator\Desktop\Pixel Legacy Frontier\apps\server
+npm error workspace server@0.0.1
+npm error location C:\Users\Administrator\Desktop\Pixel Legacy Frontier\apps\server
+npm error command failed
+npm error command C:\Windows\system32\cmd.exe /d /s /c ts-node src/index.ts

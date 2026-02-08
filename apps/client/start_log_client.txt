@@ -1,0 +1,20 @@
+
+> client@0.1.0 dev
+> next dev
+
+⚠ Port 3000 is in use by process 14620, using available port 3002 instead.
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3002
+- Network:       http://192.168.56.1:3002
+
+✓ Starting...
+⨯ Unable to acquire lock at C:\Users\Administrator\Desktop\Pixel Legacy Frontier\apps\client\.next\dev\lock, is another instance of next dev running?
+  Suggestion: If you intended to restart next dev, terminate the other process, and then try again.
+[?25h
+npm error Lifecycle script `dev` failed with error:
+npm error code 1
+npm error path C:\Users\Administrator\Desktop\Pixel Legacy Frontier\apps\client
+npm error workspace client@0.1.0
+npm error location C:\Users\Administrator\Desktop\Pixel Legacy Frontier\apps\client
+npm error command failed
+npm error command C:\Windows\system32\cmd.exe /d /s /c next dev

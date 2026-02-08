@@ -1,0 +1,29 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(uuid())
+  username  String   @unique
+  password  String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  
+  // Balance
+  coins     Int      @default(100)
+  role      String   @default("user")
+}
+
+model PixelHistory {
+  id        String   @id @default(uuid())
+  x         Int
+  y         Int
+  color     String
+  createdAt DateTime @default(now())
+  ownerId   String
+}

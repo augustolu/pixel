@@ -1,0 +1,29 @@
+
+> server@0.0.1 dev
+> ts-node src/index.ts
+
+C:\Users\Administrator\Desktop\Pixel Legacy Frontier\apps\server\node_modules\ts-node\src\index.ts:859
+    return new TSError(diagnosticText, diagnosticCodes, diagnostics);
+           ^
+TSError: ⨯ Unable to compile TypeScript:
+src/services/UpkeepService.ts(4,5): error TS2353: Object literal may only specify known properties, and 'datasources' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+    at createTSError (C:\Users\Administrator\Desktop\Pixel Legacy Frontier\apps\server\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Administrator\Desktop\Pixel Legacy Frontier\apps\server\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Administrator\Desktop\Pixel Legacy Frontier\apps\server\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Administrator\Desktop\Pixel Legacy Frontier\apps\server\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Administrator\Desktop\Pixel Legacy Frontier\apps\server\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Administrator\Desktop\Pixel Legacy Frontier\apps\server\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14) {
+  diagnosticCodes: [ 2353 ]
+}
+npm error Lifecycle script `dev` failed with error:
+npm error code 1
+npm error path C:\Users\Administrator\Desktop\Pixel Legacy Frontier\apps\server
+npm error workspace server@0.0.1
+npm error location C:\Users\Administrator\Desktop\Pixel Legacy Frontier\apps\server
+npm error command failed
+npm error command C:\Windows\system32\cmd.exe /d /s /c ts-node src/index.ts
